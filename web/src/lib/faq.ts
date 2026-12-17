@@ -19,9 +19,14 @@ export const faqEntries: readonly FaqEntry[] = [
       "Nein. Es hilft, grob zu wissen: Welche Aufgaben kosten gerade Zeit? Wo wird KI schon genutzt, bewusst oder unbewusst? Mehr braucht es nicht.",
   },
   {
-    question: "Was ist der AI-ISCA Audit?",
+    question: "Was ist AI-ISCA?",
     answer:
-      "Eine strukturierte Bestandsaufnahme: Wo wird KI genutzt? Was fehlt beim Datenschutz? Wo liegt Compliance-Risiko? Ergebnis: eine klare, dokumentierte Grundlage für Entscheidungen.",
+      "AI-ISCA ist ein Werkzeug, das ich für die KI-Einführung in KMU und Handwerk entwickelt habe. Wir gehen gemeinsam durch Ihren Betrieb, die eingesetzten KI-Systeme und die einzelnen Einsätze. Das Werkzeug zeigt, wo Datenschutz, EU AI Act und Wirtschaftlichkeit eine Rolle spielen und was noch offen ist. Daraus entstehen ein Lagebild und ein Fahrplan, mit dem Ihr Betrieb selbst weiterarbeitet. Die Entscheidungen treffen Sie. Die Struktur orientiert sich an DIN EN ISO/IEC 42001. Das Ergebnis ist eine Grundlage für Ihre Entscheidungen.",
+  },
+  {
+    question: "Was ist die ISO/IEC 42001?",
+    answer:
+      "Viele Betriebe kennen das: Irgendwann schreibt man auf, wie gearbeitet wird. Wer was prüft, wer was freigibt, was passiert, wenn etwas schiefgeht. Bei der Qualität heißt das oft ISO 9001, bei der Arbeitssicherheit Unterweisung und Gefährdungsbeurteilung. Beliebt ist das nicht immer. Aber es sorgt dafür, dass nicht alles an einem einzigen Kopf hängt.\n\nMit KI ist etwas Neues in die Betriebe gekommen, oft schneller, als jemand hinterherschreiben konnte. Einer probiert ein Werkzeug aus, eine andere nimmt ein zweites, und nach ein paar Monaten weiß niemand mehr genau, wo überall KI mitarbeitet.\n\nFür diese Lage gibt es seit Dezember 2023 die ISO/IEC 42001. Sie ist die erste internationale Norm für ein KI-Managementsystem. Inzwischen gibt es sie auch auf Deutsch, als DIN EN ISO/IEC 42001.\n\nEine Liste erlaubter Programme steht darin nicht. Die Norm fragt nach dem, was im Betrieb geregelt sein sollte: Wer entscheidet, wo KI eingesetzt wird? Wer trägt dafür die Verantwortung? Welche Risiken nimmt man in Kauf und welche nicht? Was müssen die Menschen wissen, die damit arbeiten? Und woran merkt man, ob sich der Einsatz bewährt, und was ändert man, wenn nicht?\n\nAufgebaut ist sie wie die ISO 9001. Wer schon ein Qualitätsmanagement hat, findet sich darin schnell zurecht. Sie gilt für kleine wie große Unternehmen.\n\nWichtig ist auch, was die Norm nicht ist. Sie ist kein Gesetz und ersetzt weder den EU AI Act noch den Datenschutz. Sie gibt einen Rahmen, in dem man diese Pflichten geordnet angehen kann. Ein Unternehmen kann sich danach zertifizieren lassen, muss es aber nicht. Man kann sie auch einfach als Orientierung nutzen.\n\nAn dieser Struktur orientiert sich auch AI-ISCA. Am Ende geht es um eine einfache Frage: nicht nur, was KI kann, sondern ob der Betrieb weiß, was er mit ihr tut.",
   },
   {
     question: "Was ist Prozess-Erfassung?",
@@ -46,7 +51,7 @@ export const faqEntries: readonly FaqEntry[] = [
   {
     question: "Was kommt nach dem Orientierungsgespräch?",
     answer:
-      "Je nach Situation: ein AI-ISCA Audit, Prozess-Erfassung, ein AI Literacy Workshop, ein Pilotprojekt oder der Claude Cowork Workshop. Viele starten mit einem Potenzial-Scan, ich empfehle das, was zu Ihrem Betrieb passt, kein Standardpaket.",
+      "Je nach Situation: ein Lagebild mit AI-ISCA, Prozess-Erfassung, ein AI Literacy Workshop, ein Pilotprojekt oder der Claude Cowork Workshop. Viele starten mit einem Potenzial-Scan, ich empfehle das, was zu Ihrem Betrieb passt, kein Standardpaket.",
   },
 ];
 

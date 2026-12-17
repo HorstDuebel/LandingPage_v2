@@ -68,8 +68,19 @@ export default function Home() {
                   </p>
                 </div>
 
+                <p className="body-text-note !mt-3">
+                  Mit System. Orientiert an der{" "}
+                  <Link
+                    href="/faq/#iso-iec-42001"
+                    className="underline underline-offset-2"
+                  >
+                    ISO/IEC 42001
+                  </Link>
+                  .
+                </p>
+
                 <PrimaryCtaLink
-                  className="btn-primary hero-lead-cta__button mt-10 w-full"
+                  className="btn-primary hero-lead-cta__button mt-6 w-full"
                   trackLabel="hero"
                 >
                   Kostenfreies Orientierungsgespräch{"\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0"}[ 30 Minuten ]
@@ -180,8 +191,13 @@ export default function Home() {
                   >
                     Kompetenz
                   </Link>
-                  . Ihre Maßnahmen sind dabei nachvollziehbar dokumentiert, auch
-                  mit Blick auf den EU AI Act.
+                  .
+                </p>
+                <p>
+                  Meine Vorgehensweise orientiert sich an der ISO/IEC 42001, der
+                  internationalen Norm für KI-Managementsysteme. Ihre Maßnahmen
+                  werden nachvollziehbar dokumentiert, auch mit Blick auf den EU
+                  AI Act und die DSGVO.
                 </p>
               </div>
               <p className="body-text !max-w-none">
@@ -289,14 +305,18 @@ export default function Home() {
                 ohne das eigene Denken an sie abzugeben.
               </p>
               <p className="body-text !max-w-none">
-                KI wird erst durch Menschen, Prozesse und Entscheidungen wirksam.
-                Deshalb braucht es einen gesunden Blick ohne Hype auf das, was KI
-                kann, was sie nicht kann und was sie mit uns macht.
+                Neue Technik kommt nicht über Software in einen Betrieb, sondern
+                über Menschen. Das habe ich im 3D-Druck gelernt, als erfahrene
+                Modellbauer die neue Technik zunächst ablehnten. Überzeugt hat sie
+                nicht die Maschine, sondern das Verständnis dafür, was sie damit
+                erreichen konnten.
               </p>
               <p className="body-text !max-w-none">
                 Wer KI nutzt, muss den eigenen Kopf im Training halten, genau wie
                 einen Muskel. Antworten prüfen, Zusammenhänge verstehen,
-                Verantwortung behalten.
+                Verantwortung behalten. Und das Erfahrungswissen im Betrieb
+                pflegen: Es wird gebraucht, spätestens wenn die Technik einmal
+                ausfällt.
               </p>
               <p className="body-text !max-w-none">
                 Die entscheidende Frage ist deshalb nicht nur: Was kann KI heute?
@@ -417,6 +437,10 @@ export default function Home() {
                 <span className="display-title-line">{finalCta.headline}</span>
               </h2>
               <p className="section-lead mt-6">{finalCta.body}</p>
+              <p className="section-lead mt-4">
+                Ab Januar 2027 erprobe ich AI-ISCA mit ersten Betrieben. Wenn Sie
+                dabei sein möchten, sprechen Sie es im Orientierungsgespräch an.
+              </p>
               <p className="section-lead mt-4">
                 Ich sitze in Roßdorf bei Darmstadt und komme zu Ihnen in den
                 Betrieb.

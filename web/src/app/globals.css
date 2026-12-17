@@ -891,6 +891,14 @@ section[id] {
   box-shadow: 0 16px 48px color-mix(in srgb, var(--brand-dark) 22%, transparent);
 }
 
+/* Geöffnete Prozessanalyse: breiter, ohne inneren Scrollbalken */
+.flip-card--wide.flip-card--open .flip-card__flyout {
+  width: min(46rem, calc(100vw - 2rem));
+  width: min(46rem, calc(100dvw - 2rem));
+  max-height: none;
+  overflow: visible;
+}
+
 .flip-card__inner {
   position: relative;
   display: flex;

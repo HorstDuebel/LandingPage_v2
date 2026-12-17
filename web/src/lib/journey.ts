@@ -22,8 +22,8 @@ export const journeySteps: JourneyStep[] = [
   {
     n: "01",
     id: "audit",
-    title: "Audit",
-    offerTitle: "AI-ISCA Audit",
+    title: "Assessment",
+    offerTitle: "AI-ISCA Assessment",
     offerDesc:
       "Eine strukturierte Bestandsaufnahme: Wo wird KI schon genutzt? Wo liegen Datenschutz- und Compliance-Risiken? Ergebnis ist eine dokumentierte Grundlage für Ihre Entscheidungen.",
     offerMeta: "Strukturiert · als Entscheidungsgrundlage",
@@ -120,8 +120,8 @@ export const journeyBuildingBlocks: JourneyBuildingBlock[] = [
     stepIds: ["audit", "prozess-erfassung"],
     backModules: [
       {
-        title: "AI-ISCA Audit",
-        body: "Eine strukturierte Bestandsaufnahme: Wo wird KI schon genutzt? Wo liegen Datenschutz- und Compliance-Risiken? Ergebnis ist eine dokumentierte Grundlage für Ihre Entscheidungen.",
+        title: "AI-ISCA Assessment",
+        body: "Gemeinsam gehen wir durch Ihren Betrieb, die eingesetzten KI-Systeme und jeden einzelnen Einsatz. AI-ISCA zeigt, wo Datenschutz, EU AI Act und Wirtschaftlichkeit eine Rolle spielen und was noch offen ist. Es schlägt vor, Sie entscheiden. Daraus entsteht ein Fahrplan, mit dem Ihr Betrieb selbst weiterarbeitet. Die Daten bleiben bei Ihnen. Die Struktur orientiert sich an DIN EN ISO/IEC 42001. Das Ergebnis ist eine Grundlage für Ihre Entscheidungen, kein Rechtsgutachten und keine Zertifizierung.",
       },
       {
         title: "Prozess-Erfassung",

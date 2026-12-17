@@ -22,11 +22,20 @@ export const metadata: Metadata = {
   },
 };
 
-function FaqAnswer({ item }: { item: FaqEntry }) {
-  if (item.linkLabel && item.linkHref && item.answer.includes(item.linkLabel)) {
-    const [before, after] = item.answer.split(item.linkLabel);
+const faqAnswerClass =
+  "mt-3 copy-small font-light leading-relaxed text-[var(--muted)]";
+
+function FaqAnswerParagraph({
+  text,
+  item,
+}: {
+  text: string;
+  item: FaqEntry;
+}) {
+  if (item.linkLabel && item.linkHref && text.includes(item.linkLabel)) {
+    const [before, after] = text.split(item.linkLabel);
     return (
-      <p className="mt-3 copy-small font-light leading-relaxed text-[var(--muted)]">
+      <p className={faqAnswerClass}>
         {before}
         <Link
           href={item.linkHref}
@@ -39,18 +48,33 @@ function FaqAnswer({ item }: { item: FaqEntry }) {
     );
   }
 
-  return (
-    <p className="mt-3 copy-small font-light leading-relaxed text-[var(--muted)]">
-      {item.answer}
-    </p>
-  );
+  return <p className={faqAnswerClass}>{text}</p>;
+}
+
+function FaqAnswer({ item }: { item: FaqEntry }) {
+  const paragraphs = item.answer.split(/\r?\n\r?\n+/);
+  if (paragraphs.length === 1) {
+    return <FaqAnswerParagraph text={item.answer} item={item} />;
+  }
+
+  return paragraphs.map((paragraph) => (
+    <FaqAnswerParagraph key={paragraph} text={paragraph} item={item} />
+  ));
 }
 
 function FaqList({ entries }: { entries: readonly FaqEntry[] }) {
   return (
     <>
       {entries.map((item) => (
-        <details key={item.question} className="faq-item group">
+        <details
+          key={item.question}
+          id={
+            item.question === "Was ist die ISO/IEC 42001?"
+              ? "iso-iec-42001"
+              : undefined
+          }
+          className="faq-item group"
+        >
           <summary>
             <span className="flex items-center justify-between gap-4">
               {item.question}

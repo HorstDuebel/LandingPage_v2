@@ -49,7 +49,7 @@ function FlipOfferCard({
 
   return (
     <div
-      className={`flip-card${flipped ? " flip-card--open" : ""}`}
+      className={`flip-card${block.id === "prozessanalyse" ? " flip-card--wide" : ""}${flipped ? " flip-card--open" : ""}`}
       style={minHeight > 0 && !flipped ? { minHeight } : undefined}
     >
       <div className="flip-card__slot">
@@ -281,7 +281,9 @@ function SpecialFormatFlipCard({
 export function BuildingBlockFlipGrid() {
   const [openId, setOpenId] = useState<string | null>(null);
   const [minHeight, setMinHeight] = useState(0);
+  const [zonePad, setZonePad] = useState(0);
   const gridRef = useRef<HTMLDivElement>(null);
+  const zoneRef = useRef<HTMLDivElement>(null);
 
   const close = useCallback(() => setOpenId(null), []);
 
@@ -330,8 +332,44 @@ export function BuildingBlockFlipGrid() {
     return () => window.removeEventListener("keydown", onKeyDown);
   }, [openId, close]);
 
+  useLayoutEffect(() => {
+    if (openId !== "prozessanalyse") {
+      setZonePad(0);
+      return;
+    }
+
+    const zone = zoneRef.current;
+    const flyout = zone?.querySelector<HTMLElement>(
+      ".flip-card--wide.flip-card--open .flip-card__flyout",
+    );
+    if (!zone || !flyout) return;
+
+    const measure = () => {
+      const zoneRect = zone.getBoundingClientRect();
+      const flyRect = flyout.getBoundingClientRect();
+      const currentPad = parseFloat(getComputedStyle(zone).paddingBottom) || 0;
+      const contentBottom = zoneRect.bottom - currentPad;
+      const extra = Math.ceil(flyRect.bottom - contentBottom);
+      setZonePad(extra > 8 ? extra : 0);
+    };
+
+    measure();
+    const ro = new ResizeObserver(measure);
+    ro.observe(flyout);
+    window.addEventListener("resize", measure);
+
+    return () => {
+      ro.disconnect();
+      window.removeEventListener("resize", measure);
+    };
+  }, [openId]);
+
   return (
-    <div className="orientation-flip-zone">
+    <div
+      ref={zoneRef}
+      className="orientation-flip-zone"
+      style={zonePad > 0 ? { paddingBottom: zonePad } : undefined}
+    >
       {openId ? (
         <div
           className="flip-card__backdrop"
