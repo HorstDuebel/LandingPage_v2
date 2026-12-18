@@ -94,7 +94,7 @@ export function SiteFooter({ variant = "default" }: SiteFooterProps) {
         <div className="site-footer-legal">
           <p className="site-footer-legal__note">
             KI-Beratung und KI-Schulungen für Betriebe in Darmstadt, Frankfurt,
-            Wiesbaden und ganz Hessen.
+            Wiesbaden und ganz Deutschland.
           </p>
           <div className="site-footer-legal__row">
             <nav

@@ -179,7 +179,7 @@ export default function Home() {
                 KI-Einführung beginnt bei den Menschen, die damit arbeiten. In
                 vielen Teams ist der Antrieb längst da: Mitarbeitende probieren
                 aus, suchen bessere, schnellere Wege und entdecken sinnvolle
-                Einsatzmöglichkeiten.
+                Einsatzmöglichkeiten. Ich greife diese Motivation auf.
               </p>
               <div className="body-text !max-w-none space-y-3">
                 <ul className="list-disc space-y-1 pl-6">
