@@ -34,9 +34,14 @@ export const faqEntries: readonly FaqEntry[] = [
       "Die Aufnahme Ihres Ist-Ablaufs, mit SIPOC oder Swimlane-Diagramm. Ziel: Rollen, Übergaben und Reibungspunkte sichtbar machen, bevor automatisiert oder KI eingesetzt wird. Keine Personenbewertung, sondern Verständnis für den Betrieb.",
   },
   {
-    question: "Was ist der Claude Cowork Workshop?",
+    question: "Was ist der Claude Praxis-Workshop?",
     answer:
       "Ein praxisnaher Workshop, in dem Ihr Team Claude Cowork sicher einrichtet und nutzt, vom ersten Word-Dokument bis zu wiederkehrenden Workflows. Technisch und inhaltlich befähigend, mit klaren Sicherheitsregeln.",
+  },
+  {
+    question: "Welcher Claude-Tarif passt für meinen Betrieb?",
+    answer:
+      "Für die rein private Nutzung kommen die Claude-Tarife „Pro“ oder „Max“ infrage. Werden Claude Cowork oder Claude im Betrieb mit personenbezogenen Kunden- oder Beschäftigtendaten eingesetzt, klären wir gemeinsam den passenden geschäftlichen Account und die notwendigen Datenschutzvoraussetzungen. Im geschäftlichen Bereich sind dafür insbesondere die Tarife Team und Enterprise mit AVV/DPA relevant.",
   },
   {
     question: "Wie halte ich es mit Datenschutz und EU AI Act?",
@@ -51,7 +56,7 @@ export const faqEntries: readonly FaqEntry[] = [
   {
     question: "Was kommt nach dem Orientierungsgespräch?",
     answer:
-      "Je nach Situation: ein Lagebild mit AI-ISCA, Prozess-Erfassung, ein AI Literacy Workshop, ein Pilotprojekt oder der Claude Cowork Workshop. Viele starten mit einem Potenzial-Scan, ich empfehle das, was zu Ihrem Betrieb passt, kein Standardpaket.",
+      "Je nach Situation: ein Lagebild mit AI-ISCA, Prozess-Erfassung, ein KI-Kompetenz-Workshop, ein Pilotprojekt oder der Claude Praxis-Workshop. Viele starten mit einem Potenzial-Scan, ich empfehle das, was zu Ihrem Betrieb passt, kein Standardpaket.",
   },
 ];
 

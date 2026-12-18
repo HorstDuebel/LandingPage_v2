@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Fragment } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { AnimateIn } from "@/components/animate-in";
@@ -111,7 +112,7 @@ export default function Home() {
                 [
                   {
                     title: "Strategischer Weitblick",
-                    text: "Die KI-Entwicklung ist schneller als jede Brancheninnovation. Ich ordne für Sie ein, was zählt und was Sie ignorieren können.",
+                    text: "Die KI-Entwicklung ist schneller als jede Brancheninnovation.\nIch ordne für Sie ein, was zählt und was Sie ignorieren können.",
                   },
                   {
                     title: "Branchenwissen",
@@ -119,14 +120,21 @@ export default function Home() {
                   },
                   {
                     title: "Freiraum für Ihr Kerngeschäft",
-                    text: "Weil Sie sich nicht selbst durch Kurse und Videos arbeiten müssen, bleibt Ihre Zeit für das, was den Betrieb wirklich voranbringt.",
+                    text: "Sie müssen sich nicht durch Kurse und Videos kämpfen. Ihre Zeit bleibt bei dem, was Ihren Betrieb voranbringt.",
                   },
                 ] as const
               ).map((item, i) => (
                 <AnimateIn key={item.title} delay={i * 60}>
                   <article>
                     <h3 className="offer-card__title">{item.title}</h3>
-                    <p className="offer-card__desc">{item.text}</p>
+                    <p className="offer-card__desc">
+                      {item.text.split("\n").map((line, lineIndex) => (
+                        <Fragment key={lineIndex}>
+                          {lineIndex > 0 && <br />}
+                          {line}
+                        </Fragment>
+                      ))}
+                    </p>
                   </article>
                 </AnimateIn>
               ))}
@@ -174,9 +182,6 @@ export default function Home() {
                 Einsatzmöglichkeiten.
               </p>
               <div className="body-text !max-w-none space-y-3">
-                <p>
-                  Ich greife diesen Antrieb auf und gebe ihm einen klaren Rahmen:
-                </p>
                 <ul className="list-disc space-y-1 pl-6">
                   <li>Wo schafft KI echten Nutzen?</li>
                   <li>Welche Kompetenzen, Regeln und Grenzen braucht es?</li>
@@ -195,19 +200,20 @@ export default function Home() {
                 </p>
                 <p>
                   Meine Vorgehensweise orientiert sich an der ISO/IEC 42001, der
-                  internationalen Norm für KI-Managementsysteme. Ihre Maßnahmen
-                  werden nachvollziehbar dokumentiert, auch mit Blick auf den EU
-                  AI Act und die DSGVO.
+                  internationalen Norm für
+                  <br />
+                  KI-Managementsysteme. Ihre Maßnahmen werden nachvollziehbar
+                  dokumentiert, auch mit Blick auf den EU AI Act und die DSGVO.
                 </p>
               </div>
               <p className="body-text !max-w-none">
-                Das ist nicht nur Compliance. Das ist Befähigung.
+                Mein Ziel ist, dass Sie und Ihr Team KI verstehen, selbstständig
+                nutzen und verantwortungsvoll einsetzen können.
               </p>
             </div>
             <p className="body-text-note">
-              Ich vermittle KI-Kompetenz und stelle Ihnen die Unterlagen bereit,
-              mit denen Sie das Kompetenztraining nachvollziehbar dokumentieren
-              können.
+              Die notwendigen Schulungs- und Dokumentationsunterlagen erhalten
+              Sie von mir.
             </p>
           </div>
         </section>
@@ -242,8 +248,7 @@ export default function Home() {
                 Neue Technik in Betriebe bringen, das ist seit 1994 der rote
                 Faden. Damals war es der 3D-Druck: Systeme, die kaum jemand
                 verstand und die trotzdem zuverlässig funktionieren mussten.
-                Heute ist es KI. Das Prinzip und die Herausforderungen sind
-                ähnlich geblieben.
+                Heute ist es KI.
               </p>
             </div>
 
@@ -305,24 +310,21 @@ export default function Home() {
                 ohne das eigene Denken an sie abzugeben.
               </p>
               <p className="body-text !max-w-none">
-                Neue Technik kommt nicht über Software in einen Betrieb, sondern
-                über Menschen. Das habe ich im 3D-Druck gelernt, als erfahrene
-                Modellbauer die neue Technik zunächst ablehnten. Überzeugt hat sie
-                nicht die Maschine, sondern das Verständnis dafür, was sie damit
-                erreichen konnten.
+                Neue Technik kommt über Menschen in einen Betrieb, nicht über
+                Software. 1994 haben mir Modellbauer das beigebracht: Überzeugt
+                hat sie nicht die Maschine, sondern was sie damit erreichen
+                konnten.
               </p>
               <p className="body-text !max-w-none">
                 Wer KI nutzt, muss den eigenen Kopf im Training halten, genau wie
-                einen Muskel. Antworten prüfen, Zusammenhänge verstehen,
-                Verantwortung behalten. Und das Erfahrungswissen im Betrieb
-                pflegen: Es wird gebraucht, spätestens wenn die Technik einmal
-                ausfällt.
+                einen Muskel. Denn um KI-Ergebnisse kritisch beurteilen zu können,
+                braucht es Wissen, Erfahrung und die Fähigkeit, selbstständig zu
+                denken. Auch KI macht Fehler.
               </p>
               <p className="body-text !max-w-none">
-                Die entscheidende Frage ist deshalb nicht nur: Was kann KI heute?
-                <br />
-                Sondern auch: Wer beherrscht das System heute und wer lernt heute,
-                es in zehn Jahren zu beherrschen? Was braucht es dafür?
+                Und manchmal ist der klügste Schritt eine Pause. Kurz innehalten
+                und fragen: Was haben wir da eigentlich in der Hand? Und wer kann
+                es in zehn Jahren noch?
               </p>
             </div>
             <p className="body-text-note">
@@ -355,19 +357,13 @@ export default function Home() {
                   </p>
                 </AnimateIn>
                 <AnimateIn delay={80}>
-                  <p className="border-b border-[var(--border)] py-4 copy-small text-[var(--text)]">
-                    Vom 3D-Druck zur KI: Neue Technik in Betriebe zu bringen ist
-                    mein Beruf.
-                  </p>
-                </AnimateIn>
-                <AnimateIn delay={160}>
                   <div className="border-b border-[var(--border)] py-4">
                     <p className="trust-badge">
                       KI-Manager, Cert-IT, Nr. KI001220
                     </p>
                   </div>
                 </AnimateIn>
-                <AnimateIn delay={240}>
+                <AnimateIn delay={160}>
                   {siteConfig.linkedinUrl ? (
                     <a
                       href={siteConfig.linkedinUrl}
@@ -438,16 +434,8 @@ export default function Home() {
               </h2>
               <p className="section-lead mt-6">{finalCta.body}</p>
               <p className="section-lead mt-4">
-                Ab Januar 2027 erprobe ich AI-ISCA mit ersten Betrieben. Wenn Sie
-                dabei sein möchten, sprechen Sie es im Orientierungsgespräch an.
-              </p>
-              <p className="section-lead mt-4">
-                Ich sitze in Roßdorf bei Darmstadt und komme zu Ihnen in den
-                Betrieb.
-                <span className="final-cta-region">
-                  {" "}
-                  In Südhessen und im Rhein-Main-Gebiet
-                </span>
+                Zu Hause in Roßdorf bei Darmstadt. Ich komme zu Ihnen in den
+                Betrieb, in Rhein-Main und bundesweit.
               </p>
             </AnimateIn>
 

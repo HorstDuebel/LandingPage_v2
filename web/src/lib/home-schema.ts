@@ -2,7 +2,7 @@ import { allFaqEntries } from "@/lib/faq";
 import { siteConfig } from "@/lib/site";
 
 const businessDescription =
-  "KI-Beratung und KI-Schulungen für Betriebe aus Handwerk und Mittelstand in Darmstadt, Südhessen und Rhein-Main.";
+  "KI-Beratung und KI-Schulungen für Betriebe aus Handwerk und Mittelstand, mit Sitz bei Darmstadt und Einsätzen in ganz Deutschland.";
 
 const areaServed = [
   { "@type": "City" as const, name: "Darmstadt" },
@@ -18,6 +18,7 @@ const areaServed = [
   { "@type": "City" as const, name: "Aschaffenburg" },
   { "@type": "AdministrativeArea" as const, name: "Landkreis Bergstraße" },
   { "@type": "AdministrativeArea" as const, name: "Groß-Gerau" },
+  { "@type": "Country" as const, name: "Deutschland" },
 ];
 
 export function getHomeJsonLd() {

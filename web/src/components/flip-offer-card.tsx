@@ -141,7 +141,8 @@ function SpecialFormatFlipCard({
     const terminTop = termin?.getBoundingClientRect().top ?? window.innerHeight;
 
     const top = Math.max(12, titleRect.bottom + 20);
-    const bottomLimit = Math.min(sectionRect.bottom, terminTop) - 12;
+    const bottomLimit =
+      Math.min(sectionRect.bottom, terminTop, window.innerHeight) - 12;
     const maxHeight = Math.max(180, bottomLimit - top);
     const width = Math.min(containerRect.width, window.innerWidth - 32);
 

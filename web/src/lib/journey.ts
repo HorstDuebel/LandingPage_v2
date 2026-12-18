@@ -54,7 +54,7 @@ export const journeySteps: JourneyStep[] = [
     n: "04",
     id: "ai-literacy",
     title: "AI Literacy",
-    offerTitle: "AI Literacy Workshop",
+    offerTitle: "KI-Kompetenz-Workshop",
     offerDesc:
       "KI-Kompetenz für Ihr Team, wie der EU AI Act sie verlangt. Verstehen, was KI kann und wo ihre Grenzen liegen, an Beispielen aus Ihrem Arbeitsalltag. Mit Unterlagen für Ihre Dokumentation.",
     offerMeta: "Workshop · Module 1–4",
@@ -84,7 +84,7 @@ export const journeySteps: JourneyStep[] = [
     n: "07",
     id: "claude-cowork",
     title: "Claude Cowork",
-    offerTitle: "Claude Cowork Workshop",
+    offerTitle: "Claude Praxis-Workshop",
     offerDesc:
       "Sie bringen eine Kopie eines echten Arbeitsordners mit. Daraus bauen wir einen klar abgegrenzten Arbeitsraum.",
     offerMeta: "Workshop · Desktop-Agent · befähigend",
@@ -121,7 +121,7 @@ export const journeyBuildingBlocks: JourneyBuildingBlock[] = [
     backModules: [
       {
         title: "AI-ISCA Assessment",
-        body: "Gemeinsam gehen wir durch Ihren Betrieb, die eingesetzten KI-Systeme und jeden einzelnen Einsatz. AI-ISCA zeigt, wo Datenschutz, EU AI Act und Wirtschaftlichkeit eine Rolle spielen und was noch offen ist. Es schlägt vor, Sie entscheiden. Daraus entsteht ein Fahrplan, mit dem Ihr Betrieb selbst weiterarbeitet. Die Daten bleiben bei Ihnen. Die Struktur orientiert sich an DIN EN ISO/IEC 42001. Das Ergebnis ist eine Grundlage für Ihre Entscheidungen, kein Rechtsgutachten und keine Zertifizierung.",
+        body: "Wir gehen gemeinsam durch Ihren Betrieb: Datenschutz, EU AI Act, Nutzen, offene Fragen. Das Werkzeug schlägt vor, Sie entscheiden. Am Ende steht ein Fahrplan, mit dem Ihr Betrieb weiterarbeitet. Orientiert an DIN EN ISO/IEC 42001.",
       },
       {
         title: "Prozess-Erfassung",
@@ -133,7 +133,7 @@ export const journeyBuildingBlocks: JourneyBuildingBlock[] = [
     id: "prozessoptimierung",
     title: "Prozessoptimierung mit und ohne KI",
     description:
-      "Entlastungspotenziale finden und heben. KI nur dort, wo sie wirklich trägt.",
+      "Finden, was Ihre Leute entlastet. KI nur, wo sie wirklich trägt.",
     stepIds: ["sicherer-hafen", "pilotprojekt"],
     backModules: [
       {
@@ -158,7 +158,7 @@ export const journeyBuildingBlocks: JourneyBuildingBlock[] = [
         body: "Klare Spielregeln für Ihr Team: Was darf genutzt werden, was nicht. Verständlich formuliert und im Alltag anwendbar.",
       },
       {
-        title: "AI Literacy Workshop",
+        title: "KI-Kompetenz-Workshop",
         body: "Schulung zur KI-Kompetenz Ihres Teams nach Artikel 4 des EU AI Act. Verstehen, was KI kann und wo ihre Grenzen liegen, an Beispielen aus Ihrem Arbeitsalltag. Mit Unterlagen für Ihre Dokumentation.",
         link: {
           href: "/ki-schulung",
@@ -172,7 +172,7 @@ export const journeyBuildingBlocks: JourneyBuildingBlock[] = [
 /** Sonderkachel – Front wie Bausteine, Rückseite mit Detailtext */
 export const journeySpecialFormat = {
   id: "special" as const,
-  title: "Claude Cowork Workshop",
+  title: "Claude Praxis-Workshop",
   description:
     "Wir richten Claude Cowork mit Ihnen ein: welche Dateien Claude sehen und bearbeiten darf und wann es nachfragen muss.",
   lead: "Sie bringen eine Kopie eines echten Arbeitsordners mit. Daraus bauen wir einen klar abgegrenzten Arbeitsraum:",
@@ -185,15 +185,11 @@ export const journeySpecialFormat = {
     "Sie entscheiden selbst, welche Rechte und welchen Zugriff Claude bekommt. Und wissen, wie Sie die Arbeit jederzeit stoppen können.",
   paragraphs: [
     {
-      label: "Tarife:",
-      body: "Für die rein private Nutzung kommen die Claude-Tarife „Pro“ oder „Max“ infrage. Werden Claude Cowork und oder Claude im Betrieb mit personenbezogenen Kunden- oder Beschäftigtendaten eingesetzt, klären wir gemeinsam den passenden geschäftlichen Account und die notwendigen Datenschutzvoraussetzungen. Im geschäftlichen Bereich sind dafür insbesondere die Tarife Team und Enterprise mit AVV/DPA relevant.",
-    },
-    {
       body: "Genauso wichtig ist, welche Daten Claude überhaupt erhält. Namen, Kundennummern, Adressen oder Steuer-IDs ersetzen wir, wo sinnvoll, mit der Verarbeitung durch Platzhalter. Das reduziert das Risiko, unabhängig vom gewählten Account.",
     },
     {
       body: "Am Ende steht kein Zertifikat, sondern ein funktionierendes Setup für eine echte Aufgabe aus Ihrem Alltag, und Sie wissen, welche Freigaben Sie bewusst erteilt haben.",
     },
-  ],
+  ] as { label?: string; body: string }[],
   stepId: "claude-cowork",
 };
